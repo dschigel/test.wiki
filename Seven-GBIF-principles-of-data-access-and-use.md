@@ -2,7 +2,7 @@ GBIF.org provides a single access point to [1.4 billion - live from API] biodive
 
 ## Know what you are after: GBIF - what’s inside and why?
 
-GBIF provides access to primary biodiversity data i.e. which species have been found where and when and the means by which the observation or collection was made. Data holding institutions around the world structure their data against international standards [https://www.gbif.org/standards], and publish their datasets online [https://www.gbif.org/publishing-data] before GBIF aggregates, interpretes and indexes to enable search and filtering of the data.
+GBIF provides access to primary biodiversity data i.e. which species have been found where and when and the means by which the observation or collection was made. Data holding institutions around the world structure their data against [international standards](https://www.gbif.org/standards), and publish their datasets online [https://www.gbif.org/publishing-data] before GBIF aggregates, interpretes and indexes to enable search and filtering of the data.
 
 The majority of data contains locality data i.e. georeferenced coordinates or locality names that are further enriched through, for example, detailed metadata, sampling protocols and aligning to a taxonomic backbone. As long as your user needs and question can be addressed with scientific names, point occurrence and systematic survey data, GBIF is likely to be helpful for you. You might find it necessary to complement GBIF mediated data with other relevant data sources such as environmental, traits and morphology, genetic sequences, evolutionary history, conservation-relevant.
 
